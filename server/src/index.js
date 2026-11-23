@@ -13,12 +13,17 @@ const siteImageRoutes = require("./routes/siteImageRoutes");
 const app = express();
 const PORT = process.env.PORT || 4000;
 
+// Dominios autorizados para acceder a la API
 const allowedOrigins = [
   "http://localhost:5173",
   "https://ofelia-store.onrender.com",
-  process.env.CLIENT_URL,
-].filter(Boolean);
+  "https://ofelia-2ur.pages.dev",
+  "https://ofeliadesign.store",
+  "https://www.ofeliadesign.store",
+  ...(process.env.CLIENT_URL || "").split(","),
+].map((origin) => origin.trim()).filter(Boolean);
 
+// Configuración CORS
 app.use(
   cors({
     origin: (origin, callback) => {
@@ -37,17 +42,20 @@ app.use(
 
 app.use(express.json());
 
+// Rutas de la API
 app.use("/api/products", productRoutes);
 app.use("/api/auth", authRoutes);
 app.use("/api/orders", orderRoutes);
 app.use("/api/site-images", siteImageRoutes);
 
+// Ruta principal
 app.get("/", (req, res) => {
   res.json({
     message: "API de OFELIA funcionando correctamente ✨",
   });
 });
 
+// Health check
 app.get("/api/health", (req, res) => {
   res.json({
     status: "ok",
@@ -59,6 +67,7 @@ app.get("/api/health", (req, res) => {
   });
 });
 
+// Iniciar servidor
 async function startServer() {
   try {
     if (!process.env.MONGODB_URI) {
@@ -72,7 +81,7 @@ async function startServer() {
     console.log("✅ MongoDB Atlas conectado correctamente");
 
     app.listen(PORT, () => {
-      console.log(`🚀 API de OFELIA en http://localhost:${PORT}`);
+      console.log(`🚀 API de OFELIA funcionando en puerto ${PORT}`);
     });
   } catch (error) {
     console.error("❌ No se pudo iniciar OFELIA:", error.message);
