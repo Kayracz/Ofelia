@@ -9,7 +9,7 @@ function About() {
     <div className="about-page">
       {/* HERO */}
       <section className="about-hero">
-        <div className="about-hero-image">
+        <div className="about-hero-image about-us">
           {siteImages.storyImage ? (
             <img
               src={siteImages.storyImage}
@@ -35,7 +35,11 @@ function About() {
       {/* ORIGIN */}
       <section className="about-origin section-spacing">
         <div className="about-origin-image">
-          <span>IMAGE 01 · INSPIRATION</span>
+           <img
+              src={siteImages.heroImage}
+              alt="OFELIA — Arte en seda"
+              className="home-editorial-image hero-editorial-image"
+            />
         </div>
 
         <div className="about-origin-content">

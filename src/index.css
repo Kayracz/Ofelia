@@ -2652,6 +2652,8 @@ footer > div:last-child {
   letter-spacing: 0.13em;
 }
 
+.about-us{ opacity: 0.2;}
+
 .about-hero-image span:last-child {
   font-size: 8px;
 }
