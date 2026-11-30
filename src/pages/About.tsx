@@ -10,9 +10,9 @@ function About() {
       {/* HERO */}
       <section className="about-hero">
         <div className="about-hero-image">
-          {siteImages.heroImage ? (
+          {siteImages.storyImage ? (
             <img
-              src={siteImages.heroImage}
+              src={siteImages.storyImage}
               alt="OFELIA — Arte en seda"
               className="home-editorial-image hero-editorial-image"
             />
