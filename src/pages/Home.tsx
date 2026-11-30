@@ -37,7 +37,6 @@ function Home() {
         </div>
 
         <div className="hero-content">
-          <p className="hero-eyebrow">THE ART OF SILK</p>
           <h1>OFELIA</h1>
           <p className="hero-subtitle">Arte en seda</p>
 
@@ -55,12 +54,12 @@ function Home() {
       <section className="home-new section-spacing">
         <div className="section-heading">
           <div>
-            <p className="eyebrow">DISCOVER OUR SELECTION</p>
-            <h2>New in</h2>
+            <p className="eyebrow">Nuestra Collección</p>
+            <h2>Lo Nuevo</h2>
           </div>
 
           <Link to="/productos?new=true" className="text-link">
-            VIEW ALL <span>↗</span>
+            Ver Todo <span>↗</span>
           </Link>
         </div>
 
@@ -121,18 +120,17 @@ function Home() {
         </div>
 
         <div className="story-content">
-          <p className="eyebrow">THE STORY BEHIND THE NAME</p>
-          <h2>Una historia llamada Ofelia.</h2>
+          <p className="eyebrow">N U E S T R A  H I S T O R I A</p>
+          <h2>El legado de Ofelia</h2>
 
           <p>
-            Inspirada en nuestra abuela Ofelia, nace una marca
-            que celebra la belleza de los detalles, la expresión
-            personal y el arte de llevar seda.
+           Crecimos entre retazos, hilos y diseños, inspiradas por nuestra abuela Ofelia.
+Así nace una marca que celebra la belleza de los detalles, la expresión personal y el arte de vestir.
+
           </p>
 
           <p>
-            Diseños creados con cariño para acompañarte
-            y convertirse en parte de tu propia historia.
+            Piezas únicas, creadas con cariño para acompañarte y convertirse en parte de tu propia historia.
           </p>
 
           <Link to="/nosotras" className="text-link">

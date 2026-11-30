@@ -11,8 +11,8 @@ function About() {
         </div>
 
         <div className="about-hero-content">
-          <p className="eyebrow">THE STORY BEHIND OFELIA</p>
-          <h1>Una historia llamada Ofelia.</h1>
+          <p className="eyebrow">Nuestra Historia</p>
+          <h1>El legado de Ofelia</h1>
           <p>
             Una marca, un legado y una forma de expresarnos.
           </p>
@@ -43,36 +43,13 @@ function About() {
       </section>
 
       <section className="about-quote">
-        <p className="eyebrow">OUR PHILOSOPHY</p>
+        <p className="eyebrow">NUESTRA FILOSOFÍA</p>
         <blockquote>
-          “La belleza está en los detalles y en la forma única
-          en que cada persona los hace suyos.”
+          “Creamos piezas únicas, versátiles y atemporales que se reinventan con cada forma de llevarlas”
         </blockquote>
-        <span>THE OFELIA SPIRIT</span>
+        <span>LA ESENCIA DE OFELIA</span>
       </section>
 
-      <section className="about-design section-spacing">
-        <div className="about-design-content">
-          <p className="eyebrow">DESIGNED WITH INTENTION</p>
-          <h2>El arte de los pequeños detalles.</h2>
-
-          <p>
-            Creamos nuestros propios diseños pensando en cómo una
-            pieza puede transformar un conjunto y convertirse en
-            parte de tu estilo personal.
-          </p>
-
-          <p>
-            Nos inspira la versatilidad de la seda y la libertad
-            de llevarla de muchas maneras: alrededor del cuello,
-            en el cabello, en un bolso o como tú quieras.
-          </p>
-        </div>
-
-        <div className="about-design-image">
-          <span>IMAGE 02 · THE CREATIVE PROCESS</span>
-        </div>
-      </section>
 
       <section className="about-values">
         <div>
@@ -104,13 +81,10 @@ function About() {
       </section>
 
       <section className="about-closing">
-        <div className="about-closing-image">
-          <span>EDITORIAL IMAGE · OFELIA COLLECTION</span>
-        </div>
 
         <div className="about-closing-content">
-          <p className="eyebrow">YOUR STORY, YOUR OFELIA</p>
-          <h2>Hecho para ser parte de tu historia.</h2>
+          <p className="eyebrow">TU HISTORIA, TU OFELIA</p>
+          <h2>Hechas para ser parte de tu historia.</h2>
           <Link to="/productos" className="text-link">
             DESCUBRIR LA COLECCIÓN <span>↗</span>
           </Link>

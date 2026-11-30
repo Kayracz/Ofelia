@@ -141,7 +141,6 @@ function Header() {
         ))}
 
         <div className="mobile-menu-footer">
-          <span>THE ART OF SILK</span>
           <span>OFELIA © 2026</span>
         </div>
       </nav>
