@@ -2680,7 +2680,6 @@ footer > div:last-child {
   line-height: 1.8;
 }
 
-.about-origin,
 .about-design {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -2688,23 +2687,27 @@ footer > div:last-child {
   gap: clamp(40px, 9vw, 130px);
 }
 
-.about-origin-image,
-.about-design-image {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 530px;
-  padding: 20px;
-  background: #e8e3da;
-  color: #898278;
-  font-size: 9px;
-  letter-spacing: 0.12em;
-  text-align: center;
-}
 
 .about-origin-content,
 .about-design-content {
   max-width: 450px;
+}
+
+.about-origin-text-only {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.about-origin-text-only h2 {
+  max-width: 600px;
+}
+
+.about-origin-text-only p:not(.eyebrow) {
+  max-width: 600px;
 }
 
 .about-origin-content h2,

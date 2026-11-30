@@ -33,32 +33,25 @@ function About() {
       </section>
 
       {/* ORIGIN */}
-      <section className="about-origin section-spacing">
-        <div className="about-origin-image">
-           <img
-              src={siteImages.heroImage}
-              alt="OFELIA — Arte en seda"
-              className="home-editorial-image hero-editorial-image"
-            />
-        </div>
+<section className="about-origin section-spacing">
+  <div className="about-origin-content about-origin-text-only">
+    <p className="eyebrow">WHERE IT ALL BEGINS</p>
 
-        <div className="about-origin-content">
-          <p className="eyebrow">WHERE IT ALL BEGINS</p>
-          <h2>Todo comienza con ella.</h2>
+    <h2>Todo comienza con ella.</h2>
 
-          <p>
-            Ofelia nace inspirada en nuestra abuela: en su esencia,
-            en los recuerdos que nos acompañan y en esas pequeñas
-            cosas que hacen que una historia sea única.
-          </p>
+    <p>
+      Ofelia nace inspirada en nuestra abuela: en su esencia,
+      en los recuerdos que nos acompañan y en esas pequeñas
+      cosas que hacen que una historia sea única.
+    </p>
 
-          <p>
-            Su nombre se convirtió en el punto de partida de una
-            marca creada para celebrar la individualidad, la belleza
-            de los detalles y las distintas formas de expresarnos.
-          </p>
-        </div>
-      </section>
+    <p>
+      Su nombre se convirtió en el punto de partida de una
+      marca creada para celebrar la individualidad, la belleza
+      de los detalles y las distintas formas de expresarnos.
+    </p>
+  </div>
+</section>
 
       {/* QUOTE */}
       <section className="about-quote">
