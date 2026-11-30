@@ -1,13 +1,26 @@
 
 import { Link } from "react-router-dom";
+import { useSiteImages } from "../context/useSiteImages";
 
 function About() {
+  const { siteImages } = useSiteImages();
+
   return (
     <div className="about-page">
+      {/* HERO */}
       <section className="about-hero">
         <div className="about-hero-image">
-          <span>EDITORIAL IMAGE</span>
-          <span>IMAGEN PENDIENTE</span>
+          {siteImages.heroImage ? (
+            <img
+              src={siteImages.heroImage}
+              alt="OFELIA — Arte en seda"
+              className="home-editorial-image hero-editorial-image"
+            />
+          ) : (
+            <div className="story-image-placeholder">
+              <span>EDITORIAL IMAGE</span>
+            </div>
+          )}
         </div>
 
         <div className="about-hero-content">
@@ -19,6 +32,7 @@ function About() {
         </div>
       </section>
 
+      {/* ORIGIN */}
       <section className="about-origin section-spacing">
         <div className="about-origin-image">
           <span>IMAGE 01 · INSPIRATION</span>
@@ -42,15 +56,19 @@ function About() {
         </div>
       </section>
 
+      {/* QUOTE */}
       <section className="about-quote">
         <p className="eyebrow">NUESTRA FILOSOFÍA</p>
+
         <blockquote>
-          “Creamos piezas únicas, versátiles y atemporales que se reinventan con cada forma de llevarlas”
+          “Creamos piezas únicas, versátiles y atemporales que se
+          reinventan con cada forma de llevarlas”
         </blockquote>
+
         <span>LA ESENCIA DE OFELIA</span>
       </section>
 
-
+      {/* VALUES */}
       <section className="about-values">
         <div>
           <p className="eyebrow">01 / PERSONALITY</p>
@@ -80,11 +98,12 @@ function About() {
         </div>
       </section>
 
+      {/* CLOSING */}
       <section className="about-closing">
-
         <div className="about-closing-content">
           <p className="eyebrow">TU HISTORIA, TU OFELIA</p>
           <h2>Hechas para ser parte de tu historia.</h2>
+
           <Link to="/productos" className="text-link">
             DESCUBRIR LA COLECCIÓN <span>↗</span>
           </Link>
