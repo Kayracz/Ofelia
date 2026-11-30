@@ -2650,9 +2650,9 @@ footer > div:last-child {
   color: #898278;
   font-size: 9px;
   letter-spacing: 0.13em;
+  opacity: 0.2;
 }
 
-.about-us{ opacity: 0.2;}
 
 .about-hero-image span:last-child {
   font-size: 8px;

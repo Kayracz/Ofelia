@@ -9,7 +9,7 @@ function About() {
     <div className="about-page">
       {/* HERO */}
       <section className="about-hero">
-        <div className="about-hero-image about-us">
+        <div className="about-hero-image">
           {siteImages.storyImage ? (
             <img
               src={siteImages.storyImage}
