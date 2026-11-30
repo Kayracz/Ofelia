@@ -194,7 +194,7 @@ Así nace una marca que celebra la belleza de los detalles, la expresión person
           </a>
 
           <a
-            href="https://wa.me/59170000000"
+            href="https://wa.me/59175086484"
             target="_blank"
             rel="noreferrer"
           >
