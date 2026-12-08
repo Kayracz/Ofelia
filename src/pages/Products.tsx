@@ -4,7 +4,7 @@ import { useProducts } from "../context/useProducts";
 
 const categories = [
   { label: "TODOS", value: "" },
-  { label: "NEW IN", value: "new" },
+  { label: "LO NUEVO", value: "new" },
   { label: "PAÑOLETAS", value: "panolletas" },
   { label: "FLECOS", value: "flecos" },
   { label: "TWILLYS", value: "twillys" },

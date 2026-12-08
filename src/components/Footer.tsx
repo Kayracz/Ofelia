@@ -22,7 +22,7 @@ function Footer() {
           </Link>
 
           <Link to="/productos?new=true">
-            Novedades
+            Lo Nuevo
           </Link>
 
           <Link to="/productos?categoria=panolletas">

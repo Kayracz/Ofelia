@@ -81,7 +81,7 @@ const handleAddToCart = () => {
             )}
 
             {product.isNew && (
-              <span className="detail-new-label">NEW IN</span>
+              <span className="detail-new-label">LO NUEVO</span>
             )}
 
             <span className="detail-image-note">

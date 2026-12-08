@@ -11,7 +11,7 @@ function Header() {
   const closeMenu = () => setMenuOpen(false);
 
   const navLinks = [
-    { label: "NEW IN", to: "/productos?new=true" },
+    { label: "LO NUEVO", to: "/productos?new=true" },
     { label: "PAÑOLETAS", to: "/productos?categoria=panolletas" },
     { label: "FLECOS", to: "/productos?categoria=flecos" },
     { label: "TWILLYS", to: "/productos?categoria=twillys" },
