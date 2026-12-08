@@ -1,4 +1,3 @@
-
 require("dotenv").config();
 
 const express = require("express");
@@ -47,6 +46,7 @@ app.use("/api/products", productRoutes);
 app.use("/api/auth", authRoutes);
 app.use("/api/orders", orderRoutes);
 app.use("/api/site-images", siteImageRoutes);
+app.route("/api/products", productsRoutes);
 
 // Ruta principal
 app.get("/", (req, res) => {

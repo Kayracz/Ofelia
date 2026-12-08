@@ -1,0 +1,12 @@
+
+name = "ofelia-api"
+main = "src/index.js"
+compatibility_date = "2026-12-07"
+
+[observability]
+enabled = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ofelia-db"
+database_id = "03c366f4-6d30-456c-b269-227d2ebfe053"
