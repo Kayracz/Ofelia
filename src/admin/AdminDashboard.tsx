@@ -44,7 +44,7 @@ function AdminDashboard() {
 
         <article className="admin-stat-card">
           <div className="admin-stat-top">
-            <span>NEW IN</span>
+            <span>Novedades</span>
             <span className="admin-stat-icon">✳</span>
           </div>
           <strong>{newProducts.toString().padStart(2, "0")}</strong>
